@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Snippet</title>
+    <style>
+    div p {
+        color: blue;
+    }
+    ul >li{
+        color: green;
+        
+    }
+    h1+h2{
+        color: red;
+    }
+    div:hover{
+        background-color: yellow;
+        color: brown;
+    }
+    a{
+        text-decoration: none;
+        color: purple;
+    }
+    p::after{
+        content: " - This is a paragraph.";
+        font-weight: bold;
+    }
+    p::first-letter{
+        font-size: 200%;
+        color: orange;
+    }
+    </style>
+</head>
+<body>
+<h1>My HTML Snippet</h1>
+<h2> Subheading</h2>
+<div>
+    <p>This paragraph is inside a div and should be blue.</p>
+
+<p>Welcome to this simple HTML snippet. Here are some elements together:</p>
+</div>
+
+<a href="https://www.example.com">Visit Example</a>
+
+<ul>
+  <li>Apple</li>
+  <li>Banana</li>
+  <li>Cherry</li>
+</ul>
+
+<label for="name">Name:</label>
+<input type="text" id="name" name="name">
+
+<button>Click Me</button>
+
